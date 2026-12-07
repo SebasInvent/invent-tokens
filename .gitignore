@@ -1,0 +1,7 @@
+node_modules/
+# Informes generados sobre datos reales: nunca al repositorio.
+informes/
+invent-tokens.html
+invent-tokens.json
+*.informe.*
+.DS_Store
