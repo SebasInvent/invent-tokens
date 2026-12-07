@@ -1,0 +1,34 @@
+{
+  "name": "invent-tokens",
+  "version": "0.1.0",
+  "description": "Mide a dónde se van tus tokens de Claude Code, encuentra el desperdicio y te dice cuánto ahorras si lo recortas. Sin dependencias, 100 % local.",
+  "type": "module",
+  "bin": {
+    "invent-tokens": "bin/invent-tokens.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/invent-tokens.js",
+    "demo": "node bin/invent-tokens.js --demo",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "tokens",
+    "cost",
+    "usage",
+    "context",
+    "mcp"
+  ],
+  "author": "Invent Agency",
+  "license": "MIT"
+}
